@@ -1,5 +1,9 @@
 CREATE TABLE tasks(
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    name VARCHAR(80) NOT NULL,
-    date DATE NOT NULL
+    title VARCHAR(80) NOT NULL,
+    description VARCHAR(255),
+    due_date DATE,
+    status VARCHAR(20) NOT NULL,
+    priority VARCHAR(20) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL
 );
